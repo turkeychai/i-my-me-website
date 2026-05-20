@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "skills": {
+    "liquid-theme-a11y": {
+      "source": "benjaminsehl/liquid-skills",
+      "sourceType": "github",
+      "skillPath": "skills/liquid-theme-a11y/SKILL.md",
+      "computedHash": "3e5a3e25e6e234be0dbd315a23a2fb1da148b9cbbc9a64f51c12b8013d0ef847"
+    },
+    "liquid-theme-standards": {
+      "source": "benjaminsehl/liquid-skills",
+      "sourceType": "github",
+      "skillPath": "skills/liquid-theme-standards/SKILL.md",
+      "computedHash": "bdefa886c67239815efa2a303188f508936f8474c8e768b53a97e197544411d5"
+    },
+    "shopify-liquid-themes": {
+      "source": "benjaminsehl/liquid-skills",
+      "sourceType": "github",
+      "skillPath": "skills/shopify-liquid-themes/SKILL.md",
+      "computedHash": "4c4afe344d3e9b2b7da15a50aa9cb1863de01054e7e61f94119f3b4367bee67d"
+    }
+  }
+}
